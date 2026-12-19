@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>Can't display article</title>
+</head>
+
+<body>
+  <h1>Article can't be loaded</h1>
+  <a id="back" href="/">Go back</a>
+</body>
+<script>
+  const urlParams = new URLSearchParams(window.location.search);
+  const query = urlParams.get("query");
+
+  document.querySelector("#back").href = "/search?query=" + (query ? encodeURIComponent(query) : "");
+</script>
+
+</html>
