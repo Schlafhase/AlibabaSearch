@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&display=swap");
+
+html {
+  font-family: "Noto Sans SC", sans-serif;
+  font-size: clamp(0.6rem, 4vw, 1rem);
+  background: #111;
+  color: #eee;
+}
+
+body {
+  width: 90%;
+  margin: 0 auto;
+  max-width: 600px;
+}
+
+a {
+  color: cornflowerblue;
+}
+
+input,
+button {
+  min-height: 44px;
+  box-sizing: border-box;
+}

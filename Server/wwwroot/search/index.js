@@ -43,7 +43,7 @@ document.addEventListener("DOMContentLoaded", async function () {
     return;
   }
 
-  if (!results) {
+  if (!results || results.length == 0) {
     resultsDiv.textContent = "No results";
     return;
   }

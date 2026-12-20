@@ -1,0 +1,35 @@
+html[reveal-propaganda="true"] {
+  .irrelevant {
+    opacity: 0.5;
+  }
+  .western-enemy {
+    background: blue;
+  }
+
+  .no-proof {
+    background: lime;
+  }
+
+  .emotional {
+    background: #911;
+  }
+
+  .skewed {
+    background: darkslategrey;
+  }
+
+  .invalidate-protests {
+    background: purple;
+  }
+}
+
+.irrelevant,
+.western-enemy,
+.no-proof,
+.emotional,
+.skewed,
+.invalidate-protests {
+  transition:
+    background-color 400ms ease,
+    opacity 400ms ease;
+}

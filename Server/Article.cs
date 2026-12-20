@@ -1,6 +1,9 @@
+using MemoryPack;
+
 namespace Server
 {
-    public struct Article
+    [MemoryPackable]
+    public partial struct Article
     {
         public string Title { get; set; }
         public string Description { get; set; }

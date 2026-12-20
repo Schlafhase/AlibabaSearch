@@ -4,15 +4,18 @@
 
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/global.css">
+  <link rel="stylesheet" href="/search.css">
   <title>Alibaba search results</title>
 </head>
 
 <body>
-  <h1>Alibaba Search</h1>
+  <h1><a href="/">Alibaba Search</a></h1>
   <form action="/search">
     <input type="text" name="query" id="query" placeholder="想搜什么就搜什么" />
     <input type="submit" value="搜索" />
   </form>
   <div id="results"></div>
-  <script src="/search/index.js"></script> 
+  <script src="/search/index.js"></script>
 </body>
