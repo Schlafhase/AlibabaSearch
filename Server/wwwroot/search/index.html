@@ -12,10 +12,16 @@
 
 <body>
   <h1><a href="/">Alibaba Search</a></h1>
-  <form action="/search">
-    <input type="text" name="query" id="query" placeholder="想搜什么就搜什么" />
-    <input type="submit" value="搜索" />
+  <form action="/search" autocomplete="off">
+    <div class="search-container">
+      <input type="text" name="query" id="query" placeholder="想搜什么就搜什么">
+
+      <input type="submit" id="go" value="搜索">
+
+      <div id="suggestions"></div>
+    </div>
   </form>
   <div id="results"></div>
   <script src="/search/index.js"></script>
+  <script src="/suggestions.js"></script>
 </body>

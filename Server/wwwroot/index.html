@@ -4,7 +4,7 @@
 
 <head>
   <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="/global.css">
   <link rel="stylesheet" href="/search.css">
   <title>Alibaba Search</title>
@@ -12,10 +12,16 @@
 
 <body>
   <h1>Alibaba Search</h1>
-  <form action="/search">
-    <input type="text" name="query" id="query" placeholder="想搜什么就搜什么" />
-    <input type="submit" value="搜索" />
+  <form action="/search" autocomplete="off">
+    <div class="search-container">
+      <input type="text" name="query" id="query" placeholder="想搜什么就搜什么">
+
+      <input type="submit" id="go" value="搜索">
+
+      <div id="suggestions"></div>
+    </div>
   </form>
+  <script src="/suggestions.js"></script>
 </body>
 
 </html>

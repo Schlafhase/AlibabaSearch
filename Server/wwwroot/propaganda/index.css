@@ -1,25 +1,76 @@
-html[reveal-propaganda="true"] {
+html[reveal-propaganda="false"] {
+  span::after {
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: inherit;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 0 0 8px 8px;
+    white-space: normal;
+    box-sizing: border-box;
+    width: 100vw;
+    border-bottom: solid grey 2px;
+    font-size: 1rem;
+    font-weight: bold;
+  }
+
+  span:has(span:hover)::after,
+  span:has(span:focus)::after {
+    visibility: hidden;
+  }
+
+  span {
+    position: relative;
+  }
+
   .irrelevant {
     opacity: 0.5;
   }
+
   .western-enemy {
     background: blue;
+  }
+
+  .western-enemy:hover::after,
+  .western-enemy:focus::after {
+    content: "Feindbild: Westen";
   }
 
   .no-proof {
     background: lime;
   }
 
+  .no-proof:hover::after,
+  .no-proof:focus::after {
+    content: "Meinungsdruck/Behauptung ohne Beweis";
+  }
+
   .emotional {
     background: #911;
+  }
+
+  .emotional:hover::after,
+  .emotional:focus::after {
+    content: "Emotionale Sprache";
   }
 
   .skewed {
     background: darkslategrey;
   }
 
+  .skewed:hover::after,
+  .skewed:focus::after {
+    content: "Verzerrte Darstellung";
+  }
+
   .invalidate-protests {
     background: purple;
+  }
+
+  .invalidate-protests:hover::after,
+  .invalidate-protests:focus::after {
+    content: "Protestierende als illegitime Verbrecher darstellen";
   }
 }
 

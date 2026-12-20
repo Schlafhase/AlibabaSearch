@@ -4,11 +4,7 @@ namespace Server
     {
         public static List<Article> All =
         [
-            new Article()
-            {
-                Title = "NO_MATCH",
-                Description = "Query doesn't match any articles"
-            },
+            new Article() { Title = "NO_MATCH", Description = "Query doesn't match any articles" },
             new Article()
             {
                 Title = "Violent Hong Kong protests caused by egg-waffle shortage - Experts agree",

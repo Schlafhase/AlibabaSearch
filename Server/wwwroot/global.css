@@ -14,11 +14,27 @@ body {
 }
 
 a {
-  color: cornflowerblue;
+  color: #8888ff;
+  font-weight: bold;
+  text-decoration: none;
 }
 
-input,
-button {
-  min-height: 44px;
-  box-sizing: border-box;
+a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  input,
+  button {
+    min-height: 44px;
+    box-sizing: border-box;
+  }
+}
+
+@media (min-width: 600px) {
+  input,
+  button {
+    min-height: 30px;
+    box-sizing: border-box;
+  }
 }
