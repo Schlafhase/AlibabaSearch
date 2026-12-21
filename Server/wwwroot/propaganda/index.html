@@ -148,8 +148,9 @@
       </span></p>
   </article>
   <button
-    onclick="document.documentElement.setAttribute('reveal-propaganda', document.documentElement.getAttribute('reveal-propaganda') == 'true' ? false : true)">Revel/unreveal
-    propaganda</button>
+    onclick="document.documentElement.setAttribute('reveal-propaganda', document.documentElement.getAttribute('reveal-propaganda') == 'true' ? false : true); document.querySelector('#toggle-propaganda').textContent = document.documentElement.getAttribute('reveal-propaganda') == 'true' ? 'Propaganda aufdecken' : 'Propaganda verstecken'"
+    id="toggle-propaganda">Propaganda
+    aufdecken</button>
 </body>
 
 </html>

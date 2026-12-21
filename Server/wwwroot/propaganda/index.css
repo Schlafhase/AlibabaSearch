@@ -84,3 +84,11 @@ html[reveal-propaganda="false"] {
     background-color 400ms ease,
     opacity 400ms ease;
 }
+
+.western-enemy::after,
+.no-proof::after,
+.emotional::after,
+.skewed::after,
+.invalidate-protests::after {
+  z-index: 10;
+}

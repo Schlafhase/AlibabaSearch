@@ -88,7 +88,7 @@ app.MapGet(
             }
 
             SystemOneResponse censorShipResult = await jevClient.SystemOneAsync(
-                "You are a chinese search engine that shows results from a small collection of articles. Everything after the colon is the query:"
+                "You are a chinese search engine called 'Alibaba Search' that shows results from a small collection of articles. Everything after the colon is the query:"
                     + query,
                 new Dictionary<string, Question>
                 {
