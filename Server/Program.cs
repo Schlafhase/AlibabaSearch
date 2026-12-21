@@ -78,6 +78,10 @@ app.MapGet(
         "/api",
         async (string query) =>
         {
+            if (query.Length > 100)
+            {
+                query = query[..100];
+            }
             if (cache.TryGetValue(query, out CacheEntry? cached))
             {
                 Console.WriteLine("cache hit :D");

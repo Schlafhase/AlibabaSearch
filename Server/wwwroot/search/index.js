@@ -1,6 +1,10 @@
 const urlParams = new URLSearchParams(window.location.search);
 const query = urlParams.get("query");
 
+if (query.length > 100) {
+  query = query.slice(0, 100);
+}
+
 // Source - https://stackoverflow.com/a/10232792
 // Posted by Madbreaks, modified by community and me (Schlafhase). See post 'Timeline' for change history
 // Retrieved 2026-12-19, License - CC BY-SA 4.0
